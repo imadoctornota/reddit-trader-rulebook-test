@@ -1,0 +1,10 @@
+yfinance
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+numba
+lxml
+requests
+pyarrow
